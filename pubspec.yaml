@@ -1,0 +1,21 @@
+name: males_ngoding_arch
+description: A CLI to bootstrap Flutter architecture and scaffold feature modules.
+version: 0.1.0
+homepage: https://github.com/diyanto29/males_ngoding_arch
+repository: https://github.com/diyanto29/males_ngoding_arch
+issue_tracker: https://github.com/diyanto29/males_ngoding_arch/issues
+topics:
+  - flutter
+  - cli
+  - scaffolding
+  - architecture
+
+environment:
+  sdk: '>=3.7.0 <4.0.0'
+
+dev_dependencies:
+  lints: ^5.1.1
+  test: ^1.25.15
+
+executables:
+  males_ngoding_arch: males_ngoding_arch
